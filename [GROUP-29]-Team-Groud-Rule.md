@@ -52,7 +52,8 @@ git branch, 이슈 관리, 커밋
 ### 이슈 관리
 * 주차별로 Git Project를 생성하고, 기능별로 Git issue를 등록한다.
 ### 커밋 규칙
-커밋 규칙은 [해당 블로그](https://velog.io/@recordboy/깃-커밋-메시지-컨벤션Git-Commit-Message-Convention)를 참고하였다.
+커밋 규칙은 [해당 블로그](https://velog.io/@recordboy/깃-커밋-메시지-컨벤션Git-Commit-Message-Convention)를 참고하였다.   
+깃 커밋은 기본적으로 한글로 작성한다.
 #### 제목
 * 커밋 제목은 커밋의 타입과 커밋에 대한 요약으로 구성한다. ex) [TYPE] 제목
 * 타입은 이하 중 하나를 택일하여 붙인인다.

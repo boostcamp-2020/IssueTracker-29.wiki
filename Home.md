@@ -1,2 +1,5 @@
-Welcome to the IssueTracker-29 wiki!    
-[Team Groud Rule](/boostcamp-2020/IssueTracker-29/wiki/[GROUP-29]-Team-Groud-Rule)
+## Group Issue Tracker Project 29
+
+### Basic Concept
+* [Team Groud Rule](/boostcamp-2020/IssueTracker-29/wiki/[GROUP-29]-Team-Groud-Rule)
+* [Spec Requirement](/boostcamp-2020/IssueTracker-29/wiki/기능-요구사항-목록)

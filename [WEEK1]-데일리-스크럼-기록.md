@@ -16,3 +16,36 @@
     * 특정 issue ID의 comment 표시
     * comment 수정
     * comment 삭제
+
+# Day3
+
+### milestone API 구현
+* Milestone API 관련 router, middleware, database query 구현
+    * API 명세 작성한 대로 router 설정(GET, POST, PUT, DELETE)
+    * 각 API별 middleware 함수 구현
+    * 각 API별 필요한 데이터베이스 쿼리 작성
+* IssueByMilestone API 관련 구현 ( 구현 방식은 위와 동일 )
+    * 해당 milestone 클릭시 관련된 issue 목록 가져오기 ( open된 issue, close된 issue 개수 포함 )
+    * 해당 milestone에 새로운 issue 추가하기
+
+* toggleMilestoneState API 구현
+    * isOpen 상태 변화 API 구현
+    * true -> false, false -> true
+    
+### label API 구현
+* label API 관련 router, middleware, database query 구현
+    * label API 명세를 따라 router 설정
+    * 각 API 별 middleware 구현
+    * 각 API 별 DB query 작성
+
+### issue API 구현
+* 모든 이슈 읽어오기
+* 이슈 생성
+* 이슈를 issue_id를 기반으로 가져오기
+* issue를 업데이트하기
+* id를 기반으로 issue 삭제하기
+
+### user API 구현
+* 회원가입/로그인 API에 대한 테스트 응답 구현
+* passport, OAuth 학습
+* 로그아웃 API의 사용 여부에 대해 논의중

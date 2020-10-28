@@ -1,5 +1,9 @@
 # 팀 그라운드 룰
 
+## 변경사항
+* 2020-10-28
+   * MERGE 커밋 머릿말 추가
+
 ## 자바스크립트 규칙
 ### 개발과정에서 Linter를 적용하여 문법적 일관성을 꾀한다
 * FE는 [Airbnb React 가이드](https://github.com/airbnb/javascript/tree/master/react)를 준수하며, BE는 [eslint-config-airbnb-base](https://www.npmjs.com/package/eslint-config-airbnb-base)를 사용한다.
@@ -64,6 +68,7 @@ git branch, 이슈 관리, 커밋
     * 테스트(TEST): 테스트 추가, 테스트 리팩토링(제품 코드 수정 없음, 테스트 코드에 관련된 모든 변경에 해당)
     * 문서(DOCS): 문서 수정(제품 코드 수정 없음)
     * 기타(CHORE): 빌드 업무 수정, 패키지 매니저 설정 등 위에 해당되지 않는 모든 변경(제품 코드 수정 없음)
+    * 머지(MERGE): 해당 커밋이 머지를 위해서 수행된 경우
 * 제목의 길이는 내용을 설명하면서도 길이를 80자 이내로 한다. 그 이상이 되는 경우 자세한 내용은 본문으로 내린다.
 * 마지막에 마침표를 붙이지 않는다.
 #### 본문

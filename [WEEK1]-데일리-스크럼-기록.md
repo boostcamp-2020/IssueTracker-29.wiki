@@ -49,3 +49,18 @@
 * 회원가입/로그인 API에 대한 테스트 응답 구현
 * passport, OAuth 학습
 * 로그아웃 API의 사용 여부에 대해 논의중
+
+# Day4
+* FrontEnd - React 개발 환경 구축
+    * Babel, Webpack 관련 패키지 설치 및 config 설정
+    * React 관련 라이브러리 설치
+    * 기본적인 Routing을 위한 BrowserRouter 설정 및 Routing을 보여주기 위한 /issue, / route 추가
+
+* BackEnd - github 로그인, JWT token 생성 기능 구현
+    * passport-github2를 이용한 github 로그인 기능 구현
+        * USER 관련 DB Query, Router, Middleware 구현
+        * GitHubStrategy 사용하여 user
+        * 로그아웃을 client에서 처리하도록 구현하기로 함
+    * jsonwebtoken
+        * JWT token 생성 구현
+        * JWT token 검증 구현

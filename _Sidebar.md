@@ -9,7 +9,7 @@
 ## 🤝 스프린트 계획 회의
 
 - [WEEK1](https://github.com/boostcamp-2020/IssueTracker-29/wiki/%EA%B8%B0%EB%8A%A5-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%A9%EB%A1%9D)
-
+- [WEEK2](https://github.com/boostcamp-2020/IssueTracker-29/wiki/WEEK2)
 ## ✒ 데일리 스크럼 기록
 
 - [WEEK1](https://github.com/boostcamp-2020/IssueTracker-29/wiki/%5BWEEK1%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)

@@ -52,6 +52,6 @@ resolve.fallback은 자체적으로 웹팩이 내용물을 resolve하는 과정�
 ## 예시
 ![예시](https://user-images.githubusercontent.com/46532449/98334965-67224c80-2047-11eb-936a-7380cb96881e.png)
 
-path의 경우 path-browserify를 사용해서 fallback 처리를 해주고 있습니다. browserify는 webpack과 같은 bundler인데, 다양한 node.js 전용 폴리필 패키지를 공개하고 있어 이를 사용할 수 있었습니다. path-browserify는 이름에서 보이는 바와 같이 path를 polyfill해주는 패키지입니다.
+path의 경우 path-browserify를 사용해서 fallback 처리를 해주고 있습니다. browserify는 webpack과 같은 bundler인데, 다양한 node.js 전용 폴리필 패키지를 공개하고 있어 이를 사용할 수 있었습니다. path-browserify는 이름에서 보이는 바와 같이 path를 polyfill해주는 패키지입니다. browserify에 대한 더 자세한 설명은 http://browserify.org/ 및 이곳에 링크되어있는 GitHub 저장소의 README를 확인하시면 됩니다.
 
 반면 process는 플러그인의 목적과 같이 단순히 'process/browser'라는 이름만을 명기하는 것을 확인할 수 있습니다. 

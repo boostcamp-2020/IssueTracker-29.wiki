@@ -4,6 +4,8 @@
 npm 모듈을 사용하다보면 분명 브라우저에서 지원한다고 적혀있는데? 왜 내가 깔면 이런 게 뜰까? 도당체 나그가 뭘 잘못을 혓길래...
 
 ## 원인
+![fantastic](https://user-images.githubusercontent.com/46532449/98326934-beb7bc80-2035-11eb-8feb-61fcbc01da8a.png)
+
 만일 웹팩 버전에 대해서 이전부터 세심히 관리를 해온 분들이 아니라면 웹팩 버전 > 5가 깔려있을 것이다. 2020년 10월에 출시된 버전입니다. 현재 5.4까지 나와있습니다. 
 
 처음에 웹팩이 나왔을 때는 FE가 살기 좋지 못한 환경이었습니다.
@@ -25,4 +27,24 @@ npm 모듈을 사용하다보면 분명 브라우저에서 지원한다고 적�
 
 ![webpack](https://user-images.githubusercontent.com/46532449/98321727-24ea1280-2029-11eb-9236-a686931aa1a1.png)
 
-웹팩 5는 2018년 웹팩 4 이후 처음으로 출시된 최신 메이저 버전이며 다양한 기능 변경 및 성능 개선을 갖고 왔습니다. 그 중에서 주목할 것은 앞서 언급한 
+웹팩 5는 2018년 웹팩 4 이후 처음으로 출시된 최신 메이저 버전이며 다양한 기능 변경 및 성능 개선을 갖고 왔습니다. 그 중에서 주목할 것은 앞서 언급한 node.js를 위한 폴리필을 제거한다는 것입니다. 이제 브라우저에서 사용하기 위한 패키지가 충분히 많아졌고, 폴리필을 위한 거대한 양의 코드를 웹팩에 탑재하는 것은 관리하기도 어렵고 웹팩을 거대하게 만들었기 때문입니다. 
+
+## 그렇다면 저희는 어떻게 해야하죠?
+![popcorn](https://user-images.githubusercontent.com/46532449/98329066-a9915c80-203a-11eb-9a93-3bed1724b0ae.png)
+
+![browserify](https://raw.githubusercontent.com/browserify/browserify/master/assets/logo.png)
+
+다행히도 웹팩은 자동으로 폴리필을 해주는 것을 지원중단했을 뿐이고 직접 폴리필 하는 것을 막지는 않았습니다. 다양한 폴리필 모듈이 여전히 우리에게 제공되고 있고, 우리가 해야할 일은 이를 구현하는 것입니다. 다양한 방법이 존재하겠으나 그 중에서 두 가지를 소개하겠습니다.
+
+![예시](https://user-images.githubusercontent.com/46532449/98334965-67224c80-2047-11eb-936a-7380cb96881e.png)
+
+## resolve.fallback
+
+## webpack.ProvidePlugin
+![fallback](https://user-images.githubusercontent.com/46532449/98335059-9769eb00-2047-11eb-8b25-54a513188fc2.png)
+![provider](https://user-images.githubusercontent.com/46532449/98335062-98028180-2047-11eb-9fcd-d84715b5d8ba.png)
+
+
+## resolve.fallback
+
+resolve.fallback은 자체적으로 

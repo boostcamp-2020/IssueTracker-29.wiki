@@ -1,7 +1,9 @@
 ## process is not defined?
 ![how can this happen to me](https://user-images.githubusercontent.com/46532449/98321626-ea807580-2028-11eb-8463-d2b0c4da5725.png)
 
-npm 모듈을 사용하다보면 분명 브라우저에서 지원한다고 적혀있는데? 왜 내가 깔면 이런 게 뜰까? 도당체 나그가 뭘 잘못을 혓길래...
+npm 모듈을 사용하다보면 분명 브라우저에서 지원한다고 적혀있는데? 왜 내가 깔면 이런 게 뜰까?
+
+왜 노드에서만 쓸 수 있는 path를 요구하는걸까?
 
 ## 원인
 ![fantastic](https://user-images.githubusercontent.com/46532449/98326934-beb7bc80-2035-11eb-8feb-61fcbc01da8a.png)

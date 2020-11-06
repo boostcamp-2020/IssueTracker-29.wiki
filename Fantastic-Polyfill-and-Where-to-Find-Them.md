@@ -36,15 +36,20 @@ npm 모듈을 사용하다보면 분명 브라우저에서 지원한다고 적�
 
 다행히도 웹팩은 자동으로 폴리필을 해주는 것을 지원중단했을 뿐이고 직접 폴리필 하는 것을 막지는 않았습니다. 다양한 폴리필 모듈이 여전히 우리에게 제공되고 있고, 우리가 해야할 일은 이를 구현하는 것입니다. 다양한 방법이 존재하겠으나 그 중에서 두 가지를 소개하겠습니다.
 
-![예시](https://user-images.githubusercontent.com/46532449/98334965-67224c80-2047-11eb-936a-7380cb96881e.png)
-
 ## resolve.fallback
+![fallback](https://user-images.githubusercontent.com/46532449/98335059-9769eb00-2047-11eb-8b25-54a513188fc2.png)
+
+resolve.fallback은 자체적으로 웹팩이 내용물을 resolve하는 과정에서 이해하지 못하는 구문이 나올 때 fallback을 해줍니다. 아래의 ProvidePlugin과는 달리 단순히 패키지를 위해서 만들어진 것이 아니라 보다 범용성이 있는 구성입니다. 웹페이지에서는 예시로 node.js의 __dirname을 path.resolve로 해결하고 있는 것을 등록하였습니다.
 
 ## webpack.ProvidePlugin
-![fallback](https://user-images.githubusercontent.com/46532449/98335059-9769eb00-2047-11eb-8b25-54a513188fc2.png)
+
 ![provider](https://user-images.githubusercontent.com/46532449/98335062-98028180-2047-11eb-9fcd-d84715b5d8ba.png)
 
+위와는 달리 webpack에서 기본으로 제공하는 플러그인으로, 파일 내부에 자동으로 해당 패키지를 임포트합니다. 
 
-## resolve.fallback
+## 예시
+![예시](https://user-images.githubusercontent.com/46532449/98334965-67224c80-2047-11eb-936a-7380cb96881e.png)
 
-resolve.fallback은 자체적으로 
+path의 경우 path-browserify를 사용해서 fallback 처리를 해주고 있습니다. browserify는 webpack과 같은 bundler인데, 다양한 node.js 전용 폴리필 패키지를 공개하고 있어 이를 사용할 수 있었습니다. path-browserify는 이름에서 보이는 바와 같이 path를 polyfill해주는 패키지입니다.
+
+반면 process는 플러그인의 목적과 같이 단순히 'process/browser'라는 이름만을 명기하는 것을 확인할 수 있습니다. 

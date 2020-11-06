@@ -6,9 +6,9 @@ npm 모듈을 사용하다보면 분명 브라우저에서 지원한다고 적�
 왜 노드에서만 쓸 수 있는 path를 요구하는걸까?
 
 ## 원인
-![fantastic](https://user-images.githubusercontent.com/46532449/98326934-beb7bc80-2035-11eb-8feb-61fcbc01da8a.png)
-
 만일 웹팩 버전에 대해서 이전부터 세심히 관리를 해온 분들이 아니라면 최신 버전인 웹팩 버전 > 5를 사용중일 겁니다. 2020년 10월에 출시된 버전입니다. 현재 5.4까지 나와있습니다. 
+
+![fantastic](https://user-images.githubusercontent.com/46532449/98326934-beb7bc80-2035-11eb-8feb-61fcbc01da8a.png)
 
 처음에 웹팩이 나왔을 때는 FE가 살기 좋지 못한 환경이었습니다.
 * 모든 모듈은 node.js 런타임을 돌리기 위해서 만들어진 상태였습니다. 

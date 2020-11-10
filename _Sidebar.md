@@ -15,6 +15,7 @@
 
 - [WEEK1](https://github.com/boostcamp-2020/IssueTracker-29/wiki/%5BWEEK1%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
 - [WEEK2](https://github.com/boostcamp-2020/IssueTracker-29/wiki/%5BWEEK2%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
+- [WEEK3](https://github.com/boostcamp-2020/IssueTracker-29/wiki/%5BWEEK3%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
 
 ## 👥 피어세션
 - [WEEK1](https://github.com/boostcamp-2020/IssueTracker-29/wiki/%5BWEEK1%5D-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)

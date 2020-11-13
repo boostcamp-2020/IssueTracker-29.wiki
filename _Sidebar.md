@@ -20,7 +20,7 @@
 ## 👥 피어세션
 - [WEEK1](https://github.com/boostcamp-2020/IssueTracker-29/wiki/%5BWEEK1%5D-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 - [WEEK2](https://github.com/boostcamp-2020/IssueTracker-29/wiki/%5BWEEK2%5D-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
-
+- [WEEK3](https://github.com/boostcamp-2020/IssueTracker-29/wiki/%5BWEEK3%5D-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 
 ## ⌛ 그룹 회고
 
